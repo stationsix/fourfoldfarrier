@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourfold Farrier</title>
+<meta name="description" content="Fourfold Farrier: hoof care for horses in mid-Michigan.">
+<!-- BEFORE LAUNCH: delete the next line so search engines can list the site. -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<!--
+  Placeholders: anything inside <mark> still needs a real answer.
+  Replace the text and remove the <mark> tags. When none are left,
+  delete the draft notice below.
+-->
+<a class="skip" href="#main">Skip to content</a>
+<p class="draft">Draft site. Everything <mark>highlighted</mark> is a placeholder, and the rest of the wording is a first pass.</p>
+
+<header class="hero">
+  <svg class="ground" viewBox="0 0 1200 700" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 0H1200V700H0Z" fill="#1f5a3c"/>
+    <path d="M430 700C520 430 760 180 1200 60V700Z" fill="#27694a"/>
+    <path d="M690 700C780 520 930 370 1200 290V700Z" fill="#2f7955"/>
+  </svg>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#area">Service area</a>
+    <a href="#about">About</a>
+    <a href="#book">Book</a>
+  </nav>
+  <div class="intro">
+    <h1>Fourfold Farrier</h1>
+    <p>Hoof care for horses in mid-Michigan.</p>
+    <a class="button" href="#book">How to book</a>
+  </div>
+  <svg class="shoes" viewBox="0 0 500 580" role="img" aria-label="Four horseshoes laid out as a horse stands: two round front shoes, one of them glowing hot from the forge, and two narrower hind shoes.">
+    <defs>
+      <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3e9ea"/><stop offset="1" stop-color="#8d9a9e"/></linearGradient>
+      <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc24a"/><stop offset="1" stop-color="#f0591c"/></linearGradient>
+      <path id="fore" pathLength="100" d="M54 205C8 135 18 34 100 34s92 101 46 171"/>
+      <path id="hind" pathLength="100" d="M58 205C16 145 32 66 76 40Q100 27 124 40C168 66 184 145 142 205"/>
+    </defs>
+    <g fill="none">
+      <g transform="translate(25 20)">
+        <use href="#fore" class="shade"/><use href="#fore" class="bar"/><use href="#fore" class="crease"/><use href="#fore" class="nails"/>
+      </g>
+      <g transform="translate(275 20)" class="hot">
+        <use href="#fore" class="shade"/><use href="#fore" class="bar"/><use href="#fore" class="crease"/><use href="#fore" class="nails"/>
+      </g>
+      <g transform="translate(25 320)">
+        <use href="#hind" class="shade"/><use href="#hind" class="bar"/><use href="#hind" class="crease"/><use href="#hind" class="nails"/>
+      </g>
+      <g transform="translate(275 320)">
+        <use href="#hind" class="shade"/><use href="#hind" class="bar"/><use href="#hind" class="crease"/><use href="#hind" class="nails"/>
+      </g>
+    </g>
+  </svg>
+</header>
+
+<main id="main">
+  <section id="services">
+    <h2>Services</h2>
+    <p class="lead"><mark>Sample list. Keep, cut or add to match what you offer.</mark></p>
+    <ul class="services">
+      <li><h3>Barefoot trim</h3><p>Trimming and balancing for horses that go without shoes.</p><mark>Price</mark></li>
+      <li><h3>Front shoes</h3><p>Shoes on the front feet, with a trim behind.</p><mark>Price</mark></li>
+      <li><h3>Full set</h3><p>A trim and shoes on all four feet.</p><mark>Price</mark></li>
+      <li><h3>Reset</h3><p>Shoes pulled, feet trimmed, and the same shoes nailed back on if they have wear left.</p><mark>Price</mark></li>
+      <li><h3>Lost shoe</h3><p>One shoe replaced between regular visits.</p><mark>Price</mark></li>
+    </ul>
+  </section>
+
+  <section id="area">
+    <div>
+      <h2>Service area</h2>
+      <p class="lead">Based in mid-Michigan and traveling to your barn.</p>
+    </div>
+    <div>
+      <ul class="towns">
+        <li><mark>Home town</mark></li>
+        <li><mark>Town or county</mark></li>
+        <li><mark>Town or county</mark></li>
+        <li><mark>Town or county</mark></li>
+      </ul>
+      <p>Outside these areas? Ask anyway. <mark>Travel limit and any trip fee</mark></p>
+    </div>
+  </section>
+
+  <section id="about">
+    <!-- Replace this div with: <img class="photo" src="photo.jpg" alt="Describe the photo"> -->
+    <div class="photo"><mark>Photo of you at work</mark></div>
+    <div>
+      <h2>About</h2>
+      <p class="lead"><mark>Your name, and one sentence on why you do this work.</mark></p>
+      <p><mark>How you learned the trade: school, apprenticeship or years under a horse.</mark></p>
+      <p><mark>Any certifications you hold and want listed. Leave this out if none.</mark></p>
+      <p><mark>What owners can expect from you, such as how you handle a nervous horse.</mark></p>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2>How to book</h2>
+    <div class="cols">
+      <div>
+        <p class="lead">Call, text or email with a few details about your horse.</p>
+        <!-- Real links look like: <a href="tel:+1..."> and <a href="mailto:..."> -->
+        <dl>
+          <div><dt>Call or text</dt><dd><mark>Phone number</mark></dd></div>
+          <div><dt>Email</dt><dd><mark>Email address</mark></dd></div>
+          <div><dt>Hours</dt><dd><mark>Days and times</mark></dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Helpful to include</h3>
+        <ul>
+          <li>How many horses, and where they are kept</li>
+          <li>Whether each one is shod or barefoot</li>
+          <li>When they were last trimmed or shod</li>
+          <li>Any lameness, or advice from your vet</li>
+          <li>How they are about having their feet handled</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Fourfold Farrier</strong><br>Mid-Michigan</p>
+  <a href="#top">Back to top</a>
+</footer>
+</body>
+</html>
