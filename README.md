@@ -1,4 +1,4 @@
-# Fourfold Farrier
+# Lucky Farrier
 
 One-page website, in plain HTML and CSS. There is nothing to install or build.
 
